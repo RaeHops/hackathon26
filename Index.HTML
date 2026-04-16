@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>School Campus Map</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+</head>
+
+<body>
+
+  <h1>School Campus Map</h1>
+
+  <div id="container">
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- SIDE PANEL -->
+    <div id="panel">
+
+      <h2 id="buildingName">Select a building</h2>
+
+      <!-- BUILDING DESCRIPTION -->
+      <div id="buildingInfo"></div>
+
+      <!-- GAME CONTROLS (NEW ADDITION) -->
+      <div id="gameControls">
+        <h3>Game Mode</h3>
+
+        <button onclick="startGame()">🎮 Start Guessing Game</button>
+        <button onclick="endGame()">🛑 Stop Game</button>
+      </div>
+
+      <hr />
+
+      <!-- FLOORS -->
+      <h3>Floors</h3>
+      <div id="floors"></div>
+
+      <!-- DEPARTMENTS -->
+      <h3>Departments</h3>
+      <div id="departments"></div>
+
+      <!-- DETAILS -->
+      <h3>Details</h3>
+      <div id="details"></div>
+
+    </div>
+  </div>
+
+  <!-- LEAFLET -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- YOUR DATA -->
+  <script src="data.js"></script>
+
+  <!-- MAIN LOGIC -->
+  <script src="script.js"></script>
+
+</body>
+</html>
